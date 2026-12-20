@@ -1,0 +1,13 @@
+server:
+  address: 0.0.0.0
+  port: 8080
+
+spring:
+  application:
+    name: public-api
+
+services:
+  listing:
+    base-url: http://localhost:8081
+  user:
+    base-url: http://localhost:8082
